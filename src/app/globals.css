@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-arena-50: #ecfdf5;
+  --color-arena-100: #d1fae5;
+  --color-arena-200: #a7f3d0;
+  --color-arena-300: #6ee7b7;
+  --color-arena-400: #34d399;
+  --color-arena-500: #10b981;
+  --color-arena-600: #059669;
+  --color-arena-700: #047857;
+  --color-arena-800: #065f46;
+  --color-arena-900: #064e3b;
+  --color-battle-400: #f87171;
+  --color-battle-500: #ef4444;
+  --color-battle-600: #dc2626;
+  --color-git-400: #f59e0b;
+  --color-git-500: #d97706;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  }
+
+  ::selection {
+    background-color: rgba(16, 185, 129, 0.3);
+    color: #fff;
+  }
+}
+
+@layer utilities {
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px rgba(16, 185, 129, 0.5), 0 0 20px rgba(16, 185, 129, 0.3);
+  }
+
+  .text-glow-red {
+    text-shadow: 0 0 10px rgba(239, 68, 68, 0.5), 0 0 20px rgba(239, 68, 68, 0.3);
+  }
+
+  .border-glow {
+    box-shadow: 0 0 10px rgba(16, 185, 129, 0.3), inset 0 0 10px rgba(16, 185, 129, 0.05);
+  }
+
+  .border-glow-red {
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.3), inset 0 0 10px rgba(239, 68, 68, 0.05);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
